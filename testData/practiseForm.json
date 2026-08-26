@@ -1,0 +1,15 @@
+
+{"practiseForm":{
+    "firstname":"shubham",
+    "lastname":"upare",
+    "email":"test@mail.com",
+    "gender":"male",
+    "mobile":1234567890,
+    "dob":"01/01/2025",
+    "subject":"hello practise form",
+    "hobbies":"sports",
+    "filepath":"../testData/",
+    "address":"warora",
+    "state":"NCR",
+    "city":"Delhi"
+}}
